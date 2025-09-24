@@ -17,7 +17,7 @@ rust-version = "1.68"
 rustix = { version = "1.0.3", default-features = false, features = ["system"] }
 
 [target.'cfg(windows)'.dependencies]
-windows-targets = "0.52.4"
+windows-link = "0.2.0"
 
 [package.metadata.release]
 pre-release-commit-message = "Release {{version}}"
